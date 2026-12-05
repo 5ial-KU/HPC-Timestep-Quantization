@@ -1,0 +1,35 @@
+# Environments and caches
+environments/
+cache/
+.venv/
+__pycache__/
+*.pyc
+
+# Models and datasets
+models/
+data/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+
+# Large profiling traces and logs
+logs/
+*.log
+*trace*.json
+*.nsys-rep
+*.sqlite
+
+# Credentials and local settings
+.env
+.env.*
+.ssh/
+*.pem
+*.key
+credentials.json
+tokens.json
+
+# System files
+.DS_Store
+.ipynb_checkpoints/
