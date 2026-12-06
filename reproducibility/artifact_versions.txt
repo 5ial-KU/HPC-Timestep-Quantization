@@ -1,0 +1,18 @@
+REPOSITORY: q-diffusion
+715783da70baa267321d6700ceb8941400c309d1
+
+REPOSITORY: geneval
+af4902f24d3ca90ebbb446dd9891a59e0f82725f
+
+REPOSITORY: mmdetection
+e9cae2d0787cd5c2fc6165a6061f92fa09e48fb1
+
+REPOSITORY: taming-transformers
+3ba01b241669f5ade541ce990f7650a3b8f65318
+
+CHECKPOINT SHA256
+fe4efff1e174c627256e44ec2991ba279b3816e364b49f9be2abc0b3ff3f8556  models/qdiffusion/sd-v1-4.ckpt
+7a1538bb65691c36da0cc466e2746049f95d6c7dfcf181a0fcd788250d48666f  models/qdiffusion/sd_w8a8_ckpt.pth
+743b7d99015f1224c6d57fd4b14d04b15cc8ec72ae7ee7831e7c71d8873b7a54  models/geneval/mask2former_swin-s-p4-w7-224_lsj_8x2_50e_coco.pth
+COCO ANNOTATIONS SHA256
+afe3b30e403dd7f228e2373023abbd60042a6e10ec6874d3652df034d289ebb9  data/coco/annotations/captions_val2017.json
