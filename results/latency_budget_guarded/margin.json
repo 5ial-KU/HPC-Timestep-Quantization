@@ -1,0 +1,7 @@
+{
+  "margin_ms": 38,
+  "calibration_samples": 165,
+  "rejected_budgets_ms": [
+    555
+  ]
+}

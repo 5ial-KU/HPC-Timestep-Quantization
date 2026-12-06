@@ -1,0 +1,166 @@
+bits,prompt,seed,repeat,fp8_steps,switches,latency_ms,new_graphs
+0000000000,A yellow kayak beside a rocky island,9001,0,0,0,563.3566558826715,0
+0000001110,A yellow kayak beside a rocky island,9001,0,15,2,610.7819811441004,0
+0000000010,A yellow kayak beside a rocky island,9001,0,5,2,562.454713974148,0
+0000000011,A yellow kayak beside a rocky island,9001,0,10,1,600.7782279048115,0
+0000111111,A yellow kayak beside a rocky island,9001,0,30,1,666.0247130785137,0
+0000000110,A yellow kayak beside a rocky island,9001,0,10,2,594.6018919348717,0
+0000001111,A yellow kayak beside a rocky island,9001,0,20,1,619.3206170573831,0
+1111111111,A yellow kayak beside a rocky island,9001,0,50,0,755.402997834608,0
+0000011111,A yellow kayak beside a rocky island,9001,0,25,1,641.741971950978,0
+0000000111,A yellow kayak beside a rocky island,9001,0,15,1,603.5534150432795,0
+0000000001,A yellow kayak beside a rocky island,9001,0,5,1,577.963283052668,0
+0000011111,A yellow kayak beside a rocky island,9001,1,25,1,641.1827178671956,0
+0000000001,A yellow kayak beside a rocky island,9001,1,5,1,559.0192980598658,0
+0000001110,A yellow kayak beside a rocky island,9001,1,15,2,624.7346240561455,0
+0000000010,A yellow kayak beside a rocky island,9001,1,5,2,561.7036528419703,0
+0000000111,A yellow kayak beside a rocky island,9001,1,15,1,624.3418559897691,0
+1111111111,A yellow kayak beside a rocky island,9001,1,50,0,738.0273218732327,0
+0000000110,A yellow kayak beside a rocky island,9001,1,10,2,586.1190019641072,0
+0000000000,A yellow kayak beside a rocky island,9001,1,0,0,544.0963299479336,0
+0000000011,A yellow kayak beside a rocky island,9001,1,10,1,580.5444689467549,0
+0000001111,A yellow kayak beside a rocky island,9001,1,20,1,622.9943779762834,0
+0000111111,A yellow kayak beside a rocky island,9001,1,30,1,681.307468097657,0
+0000001110,A yellow kayak beside a rocky island,9001,2,15,2,603.0685789883137,0
+1111111111,A yellow kayak beside a rocky island,9001,2,50,0,744.8501461185515,0
+0000000001,A yellow kayak beside a rocky island,9001,2,5,1,562.1739160269499,0
+0000000110,A yellow kayak beside a rocky island,9001,2,10,2,586.3657880108804,0
+0000011111,A yellow kayak beside a rocky island,9001,2,25,1,648.966068867594,0
+0000000010,A yellow kayak beside a rocky island,9001,2,5,2,562.2549538966268,0
+0000111111,A yellow kayak beside a rocky island,9001,2,30,1,690.1664040051401,0
+0000000011,A yellow kayak beside a rocky island,9001,2,10,1,580.927942879498,0
+0000000111,A yellow kayak beside a rocky island,9001,2,15,1,602.9401340056211,0
+0000001111,A yellow kayak beside a rocky island,9001,2,20,1,640.2100229170173,0
+0000000000,A yellow kayak beside a rocky island,9001,2,0,0,534.9601998459548,0
+1111111111,A yellow kayak beside a rocky island,9001,3,50,0,753.5805499646813,0
+0000001111,A yellow kayak beside a rocky island,9001,3,20,1,622.6124849636108,0
+0000000000,A yellow kayak beside a rocky island,9001,3,0,0,534.988998901099,0
+0000001110,A yellow kayak beside a rocky island,9001,3,15,2,600.0005269888788,0
+0000111111,A yellow kayak beside a rocky island,9001,3,30,1,657.7453238423914,0
+0000000011,A yellow kayak beside a rocky island,9001,3,10,1,585.9724909532815,0
+0000000010,A yellow kayak beside a rocky island,9001,3,5,2,562.4264921061695,0
+0000000110,A yellow kayak beside a rocky island,9001,3,10,2,582.0420829113573,0
+0000011111,A yellow kayak beside a rocky island,9001,3,25,1,641.1811010912061,0
+0000000001,A yellow kayak beside a rocky island,9001,3,5,1,557.1113270707428,0
+0000000111,A yellow kayak beside a rocky island,9001,3,15,1,611.0622999258339,0
+0000000010,A yellow kayak beside a rocky island,9001,4,5,2,561.9827248156071,0
+0000111111,A yellow kayak beside a rocky island,9001,4,30,1,659.2409720178694,0
+0000000000,A yellow kayak beside a rocky island,9001,4,0,0,558.8974121492356,0
+0000011111,A yellow kayak beside a rocky island,9001,4,25,1,642.2471608966589,0
+1111111111,A yellow kayak beside a rocky island,9001,4,50,0,761.4193339832127,0
+0000000110,A yellow kayak beside a rocky island,9001,4,10,2,583.9267880655825,0
+0000000011,A yellow kayak beside a rocky island,9001,4,10,1,580.249504186213,0
+0000000001,A yellow kayak beside a rocky island,9001,4,5,1,578.1828409526497,0
+0000001110,A yellow kayak beside a rocky island,9001,4,15,2,609.124296111986,0
+0000001111,A yellow kayak beside a rocky island,9001,4,20,1,616.9750029221177,0
+0000000111,A yellow kayak beside a rocky island,9001,4,15,1,602.9206111561507,0
+0000000001,A futuristic laboratory with robotic arms,9002,0,5,1,561.2124118488282,0
+0000000000,A futuristic laboratory with robotic arms,9002,0,0,0,543.1180607993156,0
+0000000111,A futuristic laboratory with robotic arms,9002,0,15,1,597.5294420495629,0
+1111111111,A futuristic laboratory with robotic arms,9002,0,50,0,739.6619899664074,0
+0000000011,A futuristic laboratory with robotic arms,9002,0,10,1,579.6575420536101,0
+0000000010,A futuristic laboratory with robotic arms,9002,0,5,2,560.3858469985425,0
+0000000110,A futuristic laboratory with robotic arms,9002,0,10,2,575.1721279229969,0
+0000001110,A futuristic laboratory with robotic arms,9002,0,15,2,597.3553580697626,0
+0000001111,A futuristic laboratory with robotic arms,9002,0,20,1,612.6179450657219,0
+0000111111,A futuristic laboratory with robotic arms,9002,0,30,1,672.0736250281334,0
+0000011111,A futuristic laboratory with robotic arms,9002,0,25,1,635.8227720484138,0
+0000011111,A futuristic laboratory with robotic arms,9002,1,25,1,655.3992738481611,0
+0000001110,A futuristic laboratory with robotic arms,9002,1,15,2,599.0505330264568,0
+0000000001,A futuristic laboratory with robotic arms,9002,1,5,1,558.0860308837146,0
+1111111111,A futuristic laboratory with robotic arms,9002,1,50,0,748.7959580030292,0
+0000001111,A futuristic laboratory with robotic arms,9002,1,20,1,619.5596219040453,0
+0000000110,A futuristic laboratory with robotic arms,9002,1,10,2,580.6185349356383,0
+0000000111,A futuristic laboratory with robotic arms,9002,1,15,1,598.11947401613,0
+0000000000,A futuristic laboratory with robotic arms,9002,1,0,0,549.5471700560302,0
+0000000010,A futuristic laboratory with robotic arms,9002,1,5,2,559.4859449192882,0
+0000000011,A futuristic laboratory with robotic arms,9002,1,10,1,579.5513298362494,0
+0000111111,A futuristic laboratory with robotic arms,9002,1,30,1,653.5056170541793,0
+0000000000,A futuristic laboratory with robotic arms,9002,2,0,0,532.8505109064281,0
+0000011111,A futuristic laboratory with robotic arms,9002,2,25,1,653.7118258420378,0
+0000001110,A futuristic laboratory with robotic arms,9002,2,15,2,609.9431719630957,0
+0000000010,A futuristic laboratory with robotic arms,9002,2,5,2,559.3469319865108,0
+0000000110,A futuristic laboratory with robotic arms,9002,2,10,2,578.7605000659823,0
+0000111111,A futuristic laboratory with robotic arms,9002,2,30,1,653.3700288273394,0
+0000000111,A futuristic laboratory with robotic arms,9002,2,15,1,595.9970569238067,0
+1111111111,A futuristic laboratory with robotic arms,9002,2,50,0,752.1190629340708,0
+0000000001,A futuristic laboratory with robotic arms,9002,2,5,1,555.8240299578756,0
+0000000011,A futuristic laboratory with robotic arms,9002,2,10,1,577.5107468944043,0
+0000001111,A futuristic laboratory with robotic arms,9002,2,20,1,623.4844399150461,0
+0000000000,A futuristic laboratory with robotic arms,9002,3,0,0,533.2681268919259,0
+0000000010,A futuristic laboratory with robotic arms,9002,3,5,2,569.4770750124007,0
+0000111111,A futuristic laboratory with robotic arms,9002,3,30,1,654.6020768582821,0
+0000000001,A futuristic laboratory with robotic arms,9002,3,5,1,556.808726163581,0
+0000000111,A futuristic laboratory with robotic arms,9002,3,15,1,598.7991169095039,0
+0000000011,A futuristic laboratory with robotic arms,9002,3,10,1,576.5539901331067,0
+0000001110,A futuristic laboratory with robotic arms,9002,3,15,2,598.9101640880108,0
+0000001111,A futuristic laboratory with robotic arms,9002,3,20,1,631.1782461125404,0
+0000011111,A futuristic laboratory with robotic arms,9002,3,25,1,631.8548510316759,0
+0000000110,A futuristic laboratory with robotic arms,9002,3,10,2,577.3575829807669,0
+1111111111,A futuristic laboratory with robotic arms,9002,3,50,0,738.0930089857429,0
+0000000111,A futuristic laboratory with robotic arms,9002,4,15,1,600.6273981183767,0
+0000000001,A futuristic laboratory with robotic arms,9002,4,5,1,572.0902231987566,0
+0000111111,A futuristic laboratory with robotic arms,9002,4,30,1,672.3538211081177,0
+0000011111,A futuristic laboratory with robotic arms,9002,4,25,1,637.5767579302192,0
+0000000011,A futuristic laboratory with robotic arms,9002,4,10,1,575.2121959812939,0
+0000000110,A futuristic laboratory with robotic arms,9002,4,10,2,575.7531970739365,0
+0000001110,A futuristic laboratory with robotic arms,9002,4,15,2,597.2217849921435,0
+0000001111,A futuristic laboratory with robotic arms,9002,4,20,1,616.2823990453035,0
+0000000010,A futuristic laboratory with robotic arms,9002,4,5,2,557.3157148901373,0
+1111111111,A futuristic laboratory with robotic arms,9002,4,50,0,735.4931179434061,0
+0000000000,A futuristic laboratory with robotic arms,9002,4,0,0,541.1953248549253,0
+0000000111,A red fox standing in a snowy forest,9003,0,15,1,594.1507040988654,0
+0000000010,A red fox standing in a snowy forest,9003,0,5,2,557.9798938706517,0
+0000000001,A red fox standing in a snowy forest,9003,0,5,1,560.96370681189,0
+0000000000,A red fox standing in a snowy forest,9003,0,0,0,534.0419970452785,0
+0000000110,A red fox standing in a snowy forest,9003,0,10,2,581.7351499572396,0
+0000000011,A red fox standing in a snowy forest,9003,0,10,1,588.944461196661,0
+0000001110,A red fox standing in a snowy forest,9003,0,15,2,598.123585106805,0
+0000111111,A red fox standing in a snowy forest,9003,0,30,1,663.8363329693675,0
+0000011111,A red fox standing in a snowy forest,9003,0,25,1,647.7868019137532,0
+1111111111,A red fox standing in a snowy forest,9003,0,50,0,735.8722018543631,0
+0000001111,A red fox standing in a snowy forest,9003,0,20,1,619.6231821086258,0
+0000000010,A red fox standing in a snowy forest,9003,1,5,2,561.5547460038215,0
+0000000111,A red fox standing in a snowy forest,9003,1,15,1,615.3355110436678,0
+0000000000,A red fox standing in a snowy forest,9003,1,0,0,545.5745470244437,0
+0000011111,A red fox standing in a snowy forest,9003,1,25,1,636.4866239018738,0
+0000001110,A red fox standing in a snowy forest,9003,1,15,2,623.4371222089976,0
+0000111111,A red fox standing in a snowy forest,9003,1,30,1,660.3280128911138,0
+0000000011,A red fox standing in a snowy forest,9003,1,10,1,583.7312401272357,0
+0000000110,A red fox standing in a snowy forest,9003,1,10,2,578.2397398725152,0
+1111111111,A red fox standing in a snowy forest,9003,1,50,0,739.6419569849968,0
+0000000001,A red fox standing in a snowy forest,9003,1,5,1,573.9079969935119,0
+0000001111,A red fox standing in a snowy forest,9003,1,20,1,620.2474229503423,0
+0000000110,A red fox standing in a snowy forest,9003,2,10,2,581.344777951017,0
+0000000010,A red fox standing in a snowy forest,9003,2,5,2,569.4427830167115,0
+0000000000,A red fox standing in a snowy forest,9003,2,0,0,532.4969650246203,0
+0000001110,A red fox standing in a snowy forest,9003,2,15,2,612.2835790738463,0
+0000011111,A red fox standing in a snowy forest,9003,2,25,1,647.3763538524508,0
+1111111111,A red fox standing in a snowy forest,9003,2,50,0,736.7178150452673,0
+0000111111,A red fox standing in a snowy forest,9003,2,30,1,681.7891239188612,0
+0000000011,A red fox standing in a snowy forest,9003,2,10,1,580.6045441422611,0
+0000000001,A red fox standing in a snowy forest,9003,2,5,1,570.4977519344538,0
+0000000111,A red fox standing in a snowy forest,9003,2,15,1,599.5246160309762,0
+0000001111,A red fox standing in a snowy forest,9003,2,20,1,622.839333023876,0
+0000001110,A red fox standing in a snowy forest,9003,3,15,2,622.9613448958844,0
+0000000011,A red fox standing in a snowy forest,9003,3,10,1,577.6961140800267,0
+0000000010,A red fox standing in a snowy forest,9003,3,5,2,573.0761950835586,0
+1111111111,A red fox standing in a snowy forest,9003,3,50,0,747.2000550478697,0
+0000000111,A red fox standing in a snowy forest,9003,3,15,1,604.0087030269206,0
+0000111111,A red fox standing in a snowy forest,9003,3,30,1,660.6539480853826,0
+0000000110,A red fox standing in a snowy forest,9003,3,10,2,580.0510740373284,0
+0000000001,A red fox standing in a snowy forest,9003,3,5,1,561.4753870759159,0
+0000011111,A red fox standing in a snowy forest,9003,3,25,1,645.8508449140936,0
+0000001111,A red fox standing in a snowy forest,9003,3,20,1,618.7560330145061,0
+0000000000,A red fox standing in a snowy forest,9003,3,0,0,535.2083870675415,0
+0000000001,A red fox standing in a snowy forest,9003,4,5,1,559.145184000954,0
+0000001110,A red fox standing in a snowy forest,9003,4,15,2,602.9416141100228,0
+1111111111,A red fox standing in a snowy forest,9003,4,50,0,734.6517301630229,0
+0000000011,A red fox standing in a snowy forest,9003,4,10,1,579.1443488560617,0
+0000111111,A red fox standing in a snowy forest,9003,4,30,1,658.9437080547214,0
+0000001111,A red fox standing in a snowy forest,9003,4,20,1,620.1294499915093,0
+0000000000,A red fox standing in a snowy forest,9003,4,0,0,532.45819802396,0
+0000000010,A red fox standing in a snowy forest,9003,4,5,2,564.7757120896131,0
+0000000111,A red fox standing in a snowy forest,9003,4,15,1,593.7132460530847,0
+0000000110,A red fox standing in a snowy forest,9003,4,10,2,588.6102591175586,0
+0000011111,A red fox standing in a snowy forest,9003,4,25,1,634.7975779790431,0
