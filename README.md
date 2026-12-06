@@ -79,3 +79,66 @@ and execution graph reuse.
 
 The proposed contribution remains under
 development and has not yet been validated.
+
+<!-- FINAL_RESULTS_START -->
+
+## Final Experimental Results
+
+All experiments were conducted on an NVIDIA H200 GPU.
+
+### GenEval and Q-Diffusion Comparison
+
+The evaluation uses 30 balanced GenEval prompts,
+four seeds per prompt, and 120 images per method.
+
+| Method | Latency (s) | GenEval Score |
+|---|---:|---:|
+| FP16 | 0.5305 | 40.00% |
+| Uniform selective FP8 | 0.7252 | 40.83% |
+| Proposed — 15 FP8 steps | 0.5920 | 40.83% |
+| Proposed — 30 FP8 steps | 0.6495 | 40.83% |
+| Q-Diffusion W8A8 | 5.2667 | 32.50% |
+
+### Key Findings
+
+- Late denoising steps are generally less sensitive
+  to quantization than early steps.
+- The proposed schedules preserve aggregate semantic
+  accuracy on the selected GenEval subset.
+- The 15-step schedule reduces latency by 18.37%
+  relative to uniform selective FP8.
+- The 30-step schedule reduces latency by 10.43%
+  relative to uniform selective FP8.
+- Shared-weight deployment reduces peak allocated
+  memory by 25.15% relative to the duplicated
+  dual-model implementation.
+- The proposed configurations achieve 8.90x and 8.11x
+  implementation-level speedups over the tested
+  Q-Diffusion baseline.
+
+### Final Figures
+
+![Timestep sensitivity](results/final_figures/01_timestep_sensitivity.png)
+
+![Precision schedules](results/final_figures/02_precision_schedules.png)
+
+![Inference latency](results/final_figures/03_latency_comparison.png)
+
+![GenEval accuracy](results/final_figures/04_geneval_heatmap.png)
+
+![Latency accuracy trade-off](results/final_figures/05_latency_accuracy_tradeoff.png)
+
+### Experimental Limitations
+
+- Compiled FP16 remains the fastest tested configuration.
+- Q-Diffusion uses Stable Diffusion 1.4 and simulated
+  INT8, while our implementation uses Stable Diffusion
+  1.5 and native selective FP8 with compilation.
+- The external baseline is therefore an implementation-level
+  comparison rather than an isolated quantization comparison.
+- GenEval uses a balanced subset rather than the full benchmark.
+- All methods use the same MMCV PyTorch attention fallback.
+- Small semantic accuracy differences are not claimed
+  to be statistically significant.
+
+<!-- FINAL_RESULTS_END -->
