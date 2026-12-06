@@ -1,0 +1,31 @@
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                aten::native_group_norm         0.37%     277.286us         1.09%     829.451us      27.648us      11.466ms        27.88%      11.466ms     382.186us            30  
+void at::native::(anonymous namespace)::RowwiseMomen...         0.00%       0.000us         0.00%       0.000us       0.000us      10.243ms        24.91%      10.243ms     341.442us            30  
+                                aten::cudnn_convolution         4.22%       3.197ms         6.40%       4.855ms      20.836us      10.079ms        24.51%      10.079ms      43.255us           233  
+                         aten::_flash_attention_forward         0.84%     635.775us         2.99%       2.268ms      25.776us       3.909ms         9.51%       3.909ms      44.420us            88  
+void pytorch_flash::flash_fwd_kernel<Flash_fwd_kerne...         0.00%       0.000us         0.00%       0.000us       0.000us       2.961ms         7.20%       2.961ms     148.074us            20  
+                                       aten::_scaled_mm         4.11%       3.118ms         5.47%       4.147ms      12.960us       2.225ms         5.41%       2.225ms       6.954us           320  
+sm90_xmma_fprop_implicit_gemm_f16f16_f16f32_f32_nhwc...         0.00%       0.000us         0.00%       0.000us       0.000us       2.026ms         4.93%       2.026ms      92.103us            22  
+                                            aten::addmm         4.11%       3.118ms         5.29%       4.007ms      13.866us       1.621ms         3.94%       1.621ms       5.610us           289  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       1.543ms         3.75%       1.543ms      35.071us            44  
+                                             aten::add_         0.15%     114.549us         0.30%     224.621us       5.760us       1.460ms         3.55%       1.460ms      37.424us            39  
+void cudnn::engines_precompiled::nchwToNhwcKernel<__...         0.00%       0.000us         0.00%       0.000us       0.000us       1.345ms         3.27%       1.345ms      20.691us            65  
+void at::native::elementwise_kernel<128, 4, at::nati...         0.00%       0.000us         0.00%       0.000us       0.000us       1.168ms         2.84%       1.168ms      38.917us            30  
+                   triton_poi_fused_convolution_silu_75         0.18%     139.629us         0.31%     234.041us       5.851us       1.133ms         2.75%       1.133ms      28.314us            40  
+                   triton_poi_fused_convolution_silu_75         0.00%       0.000us         0.00%       0.000us       0.000us       1.133ms         2.75%       1.133ms      28.314us            40  
+void cudnn::engines_precompiled::nhwcToNchwKernel<__...         0.00%       0.000us         0.00%       0.000us       0.000us     917.476us         2.23%     917.476us      27.802us            33  
+sm90_xmma_fprop_implicit_gemm_f16f16_f16f32_f32_nhwc...         0.00%       0.000us         0.00%       0.000us       0.000us     905.856us         2.20%     905.856us      41.175us            22  
+sm90_xmma_fprop_implicit_gemm_f16f16_f16f32_f32_nhwc...         0.00%       0.000us         0.00%       0.000us       0.000us     817.819us         1.99%     817.819us      40.891us            20  
+sm90_xmma_fprop_implicit_gemm_f16f16_f16f32_f32_nhwc...         0.00%       0.000us         0.00%       0.000us       0.000us     736.288us         1.79%     736.288us     105.184us             7  
+                nvjet_hsh_64x48_64x15_4x2_h_bz_bias_TNT         0.00%       0.000us         0.00%       0.000us       0.000us     728.832us         1.77%     728.832us       6.074us           120  
+                                            aten::copy_         1.03%     779.794us        25.07%      19.009ms      83.009us     601.707us         1.46%     601.707us       2.628us           229  
+sm90_xmma_fprop_implicit_gemm_f16f16_f16f32_f32_nhwc...         0.00%       0.000us         0.00%       0.000us       0.000us     601.312us         1.46%     601.312us     300.656us             2  
+                  triton_poi_fused_convolution_silu_121         0.05%      36.622us         0.08%      62.610us       6.261us     600.158us         1.46%     600.158us      60.016us            10  
+                  triton_poi_fused_convolution_silu_121         0.00%       0.000us         0.00%       0.000us       0.000us     600.158us         1.46%     600.158us      60.016us            10  
+sm90_xmma_fprop_implicit_gemm_f16f16_f16f32_f32_nhwc...         0.00%       0.000us         0.00%       0.000us       0.000us     561.793us         1.37%     561.793us      21.607us            26  
+                     aten::_efficient_attention_forward         0.17%     126.239us         0.44%     333.452us      13.338us     548.543us         1.33%     548.543us      21.942us            25  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 75.824ms
+Self CUDA time total: 41.121ms

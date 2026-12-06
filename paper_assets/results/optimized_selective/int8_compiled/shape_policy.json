@@ -1,0 +1,1474 @@
+{
+  "time_embedding.linear_1": {
+    "rows": [
+      2
+    ],
+    "in_features": 320,
+    "out_features": 1280,
+    "precision": "FP16"
+  },
+  "time_embedding.linear_2": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "FP16"
+  },
+  "down_blocks.0.attentions.0.transformer_blocks.0.attn1.to_q": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "down_blocks.0.attentions.0.transformer_blocks.0.attn1.to_k": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "down_blocks.0.attentions.0.transformer_blocks.0.attn1.to_v": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "down_blocks.0.attentions.0.transformer_blocks.0.attn1.to_out.0": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "down_blocks.0.attentions.0.transformer_blocks.0.attn2.to_q": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "down_blocks.0.attentions.0.transformer_blocks.0.attn2.to_k": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "down_blocks.0.attentions.0.transformer_blocks.0.attn2.to_v": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "down_blocks.0.attentions.0.transformer_blocks.0.attn2.to_out.0": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "down_blocks.0.attentions.0.transformer_blocks.0.ff.net.0.proj": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 2560,
+    "precision": "INT8"
+  },
+  "down_blocks.0.attentions.0.transformer_blocks.0.ff.net.2": {
+    "rows": [
+      8192
+    ],
+    "in_features": 1280,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "down_blocks.0.attentions.1.transformer_blocks.0.attn1.to_q": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "down_blocks.0.attentions.1.transformer_blocks.0.attn1.to_k": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "down_blocks.0.attentions.1.transformer_blocks.0.attn1.to_v": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "down_blocks.0.attentions.1.transformer_blocks.0.attn1.to_out.0": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "down_blocks.0.attentions.1.transformer_blocks.0.attn2.to_q": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "down_blocks.0.attentions.1.transformer_blocks.0.attn2.to_k": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "down_blocks.0.attentions.1.transformer_blocks.0.attn2.to_v": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "down_blocks.0.attentions.1.transformer_blocks.0.attn2.to_out.0": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "down_blocks.0.attentions.1.transformer_blocks.0.ff.net.0.proj": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 2560,
+    "precision": "INT8"
+  },
+  "down_blocks.0.attentions.1.transformer_blocks.0.ff.net.2": {
+    "rows": [
+      8192
+    ],
+    "in_features": 1280,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "down_blocks.0.resnets.0.time_emb_proj": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 320,
+    "precision": "FP16"
+  },
+  "down_blocks.0.resnets.1.time_emb_proj": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 320,
+    "precision": "FP16"
+  },
+  "down_blocks.1.attentions.0.transformer_blocks.0.attn1.to_q": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "down_blocks.1.attentions.0.transformer_blocks.0.attn1.to_k": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "down_blocks.1.attentions.0.transformer_blocks.0.attn1.to_v": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "down_blocks.1.attentions.0.transformer_blocks.0.attn1.to_out.0": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "down_blocks.1.attentions.0.transformer_blocks.0.attn2.to_q": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "down_blocks.1.attentions.0.transformer_blocks.0.attn2.to_k": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "down_blocks.1.attentions.0.transformer_blocks.0.attn2.to_v": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "down_blocks.1.attentions.0.transformer_blocks.0.attn2.to_out.0": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "down_blocks.1.attentions.0.transformer_blocks.0.ff.net.0.proj": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 5120,
+    "precision": "INT8"
+  },
+  "down_blocks.1.attentions.0.transformer_blocks.0.ff.net.2": {
+    "rows": [
+      2048
+    ],
+    "in_features": 2560,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "down_blocks.1.attentions.1.transformer_blocks.0.attn1.to_q": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "down_blocks.1.attentions.1.transformer_blocks.0.attn1.to_k": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "down_blocks.1.attentions.1.transformer_blocks.0.attn1.to_v": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "down_blocks.1.attentions.1.transformer_blocks.0.attn1.to_out.0": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "down_blocks.1.attentions.1.transformer_blocks.0.attn2.to_q": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "down_blocks.1.attentions.1.transformer_blocks.0.attn2.to_k": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "down_blocks.1.attentions.1.transformer_blocks.0.attn2.to_v": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "down_blocks.1.attentions.1.transformer_blocks.0.attn2.to_out.0": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "down_blocks.1.attentions.1.transformer_blocks.0.ff.net.0.proj": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 5120,
+    "precision": "INT8"
+  },
+  "down_blocks.1.attentions.1.transformer_blocks.0.ff.net.2": {
+    "rows": [
+      2048
+    ],
+    "in_features": 2560,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "down_blocks.1.resnets.0.time_emb_proj": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 640,
+    "precision": "FP16"
+  },
+  "down_blocks.1.resnets.1.time_emb_proj": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 640,
+    "precision": "FP16"
+  },
+  "down_blocks.2.attentions.0.transformer_blocks.0.attn1.to_q": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "down_blocks.2.attentions.0.transformer_blocks.0.attn1.to_k": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "down_blocks.2.attentions.0.transformer_blocks.0.attn1.to_v": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "down_blocks.2.attentions.0.transformer_blocks.0.attn1.to_out.0": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "down_blocks.2.attentions.0.transformer_blocks.0.attn2.to_q": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "down_blocks.2.attentions.0.transformer_blocks.0.attn2.to_k": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "down_blocks.2.attentions.0.transformer_blocks.0.attn2.to_v": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "down_blocks.2.attentions.0.transformer_blocks.0.attn2.to_out.0": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "down_blocks.2.attentions.0.transformer_blocks.0.ff.net.0.proj": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 10240,
+    "precision": "INT8"
+  },
+  "down_blocks.2.attentions.0.transformer_blocks.0.ff.net.2": {
+    "rows": [
+      512
+    ],
+    "in_features": 5120,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "down_blocks.2.attentions.1.transformer_blocks.0.attn1.to_q": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "down_blocks.2.attentions.1.transformer_blocks.0.attn1.to_k": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "down_blocks.2.attentions.1.transformer_blocks.0.attn1.to_v": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "down_blocks.2.attentions.1.transformer_blocks.0.attn1.to_out.0": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "down_blocks.2.attentions.1.transformer_blocks.0.attn2.to_q": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "down_blocks.2.attentions.1.transformer_blocks.0.attn2.to_k": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "down_blocks.2.attentions.1.transformer_blocks.0.attn2.to_v": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "down_blocks.2.attentions.1.transformer_blocks.0.attn2.to_out.0": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "down_blocks.2.attentions.1.transformer_blocks.0.ff.net.0.proj": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 10240,
+    "precision": "INT8"
+  },
+  "down_blocks.2.attentions.1.transformer_blocks.0.ff.net.2": {
+    "rows": [
+      512
+    ],
+    "in_features": 5120,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "down_blocks.2.resnets.0.time_emb_proj": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "FP16"
+  },
+  "down_blocks.2.resnets.1.time_emb_proj": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "FP16"
+  },
+  "down_blocks.3.resnets.0.time_emb_proj": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "FP16"
+  },
+  "down_blocks.3.resnets.1.time_emb_proj": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "FP16"
+  },
+  "up_blocks.0.resnets.0.time_emb_proj": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "FP16"
+  },
+  "up_blocks.0.resnets.1.time_emb_proj": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "FP16"
+  },
+  "up_blocks.0.resnets.2.time_emb_proj": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "FP16"
+  },
+  "up_blocks.1.attentions.0.transformer_blocks.0.attn1.to_q": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.0.transformer_blocks.0.attn1.to_k": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.0.transformer_blocks.0.attn1.to_v": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.0.transformer_blocks.0.attn1.to_out.0": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.0.transformer_blocks.0.attn2.to_q": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.0.transformer_blocks.0.attn2.to_k": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.0.transformer_blocks.0.attn2.to_v": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.0.transformer_blocks.0.attn2.to_out.0": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.0.transformer_blocks.0.ff.net.0.proj": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 10240,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.0.transformer_blocks.0.ff.net.2": {
+    "rows": [
+      512
+    ],
+    "in_features": 5120,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.1.transformer_blocks.0.attn1.to_q": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.1.transformer_blocks.0.attn1.to_k": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.1.transformer_blocks.0.attn1.to_v": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.1.transformer_blocks.0.attn1.to_out.0": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.1.transformer_blocks.0.attn2.to_q": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.1.transformer_blocks.0.attn2.to_k": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.1.transformer_blocks.0.attn2.to_v": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.1.transformer_blocks.0.attn2.to_out.0": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.1.transformer_blocks.0.ff.net.0.proj": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 10240,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.1.transformer_blocks.0.ff.net.2": {
+    "rows": [
+      512
+    ],
+    "in_features": 5120,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.2.transformer_blocks.0.attn1.to_q": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.2.transformer_blocks.0.attn1.to_k": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.2.transformer_blocks.0.attn1.to_v": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.2.transformer_blocks.0.attn1.to_out.0": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.2.transformer_blocks.0.attn2.to_q": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.2.transformer_blocks.0.attn2.to_k": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.2.transformer_blocks.0.attn2.to_v": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.2.transformer_blocks.0.attn2.to_out.0": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.2.transformer_blocks.0.ff.net.0.proj": {
+    "rows": [
+      512
+    ],
+    "in_features": 1280,
+    "out_features": 10240,
+    "precision": "INT8"
+  },
+  "up_blocks.1.attentions.2.transformer_blocks.0.ff.net.2": {
+    "rows": [
+      512
+    ],
+    "in_features": 5120,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "up_blocks.1.resnets.0.time_emb_proj": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "FP16"
+  },
+  "up_blocks.1.resnets.1.time_emb_proj": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "FP16"
+  },
+  "up_blocks.1.resnets.2.time_emb_proj": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "FP16"
+  },
+  "up_blocks.2.attentions.0.transformer_blocks.0.attn1.to_q": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.0.transformer_blocks.0.attn1.to_k": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.0.transformer_blocks.0.attn1.to_v": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.0.transformer_blocks.0.attn1.to_out.0": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.0.transformer_blocks.0.attn2.to_q": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.0.transformer_blocks.0.attn2.to_k": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.0.transformer_blocks.0.attn2.to_v": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.0.transformer_blocks.0.attn2.to_out.0": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.0.transformer_blocks.0.ff.net.0.proj": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 5120,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.0.transformer_blocks.0.ff.net.2": {
+    "rows": [
+      2048
+    ],
+    "in_features": 2560,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.1.transformer_blocks.0.attn1.to_q": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.1.transformer_blocks.0.attn1.to_k": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.1.transformer_blocks.0.attn1.to_v": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.1.transformer_blocks.0.attn1.to_out.0": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.1.transformer_blocks.0.attn2.to_q": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.1.transformer_blocks.0.attn2.to_k": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.1.transformer_blocks.0.attn2.to_v": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.1.transformer_blocks.0.attn2.to_out.0": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.1.transformer_blocks.0.ff.net.0.proj": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 5120,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.1.transformer_blocks.0.ff.net.2": {
+    "rows": [
+      2048
+    ],
+    "in_features": 2560,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.2.transformer_blocks.0.attn1.to_q": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.2.transformer_blocks.0.attn1.to_k": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.2.transformer_blocks.0.attn1.to_v": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.2.transformer_blocks.0.attn1.to_out.0": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.2.transformer_blocks.0.attn2.to_q": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.2.transformer_blocks.0.attn2.to_k": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.2.transformer_blocks.0.attn2.to_v": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.2.transformer_blocks.0.attn2.to_out.0": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.2.transformer_blocks.0.ff.net.0.proj": {
+    "rows": [
+      2048
+    ],
+    "in_features": 640,
+    "out_features": 5120,
+    "precision": "INT8"
+  },
+  "up_blocks.2.attentions.2.transformer_blocks.0.ff.net.2": {
+    "rows": [
+      2048
+    ],
+    "in_features": 2560,
+    "out_features": 640,
+    "precision": "INT8"
+  },
+  "up_blocks.2.resnets.0.time_emb_proj": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 640,
+    "precision": "FP16"
+  },
+  "up_blocks.2.resnets.1.time_emb_proj": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 640,
+    "precision": "FP16"
+  },
+  "up_blocks.2.resnets.2.time_emb_proj": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 640,
+    "precision": "FP16"
+  },
+  "up_blocks.3.attentions.0.transformer_blocks.0.attn1.to_q": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.0.transformer_blocks.0.attn1.to_k": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.0.transformer_blocks.0.attn1.to_v": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.0.transformer_blocks.0.attn1.to_out.0": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.0.transformer_blocks.0.attn2.to_q": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.0.transformer_blocks.0.attn2.to_k": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.0.transformer_blocks.0.attn2.to_v": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.0.transformer_blocks.0.attn2.to_out.0": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.0.transformer_blocks.0.ff.net.0.proj": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 2560,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.0.transformer_blocks.0.ff.net.2": {
+    "rows": [
+      8192
+    ],
+    "in_features": 1280,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.1.transformer_blocks.0.attn1.to_q": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.1.transformer_blocks.0.attn1.to_k": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.1.transformer_blocks.0.attn1.to_v": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.1.transformer_blocks.0.attn1.to_out.0": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.1.transformer_blocks.0.attn2.to_q": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.1.transformer_blocks.0.attn2.to_k": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.1.transformer_blocks.0.attn2.to_v": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.1.transformer_blocks.0.attn2.to_out.0": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.1.transformer_blocks.0.ff.net.0.proj": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 2560,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.1.transformer_blocks.0.ff.net.2": {
+    "rows": [
+      8192
+    ],
+    "in_features": 1280,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.2.transformer_blocks.0.attn1.to_q": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.2.transformer_blocks.0.attn1.to_k": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.2.transformer_blocks.0.attn1.to_v": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.2.transformer_blocks.0.attn1.to_out.0": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.2.transformer_blocks.0.attn2.to_q": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.2.transformer_blocks.0.attn2.to_k": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.2.transformer_blocks.0.attn2.to_v": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.2.transformer_blocks.0.attn2.to_out.0": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.2.transformer_blocks.0.ff.net.0.proj": {
+    "rows": [
+      8192
+    ],
+    "in_features": 320,
+    "out_features": 2560,
+    "precision": "INT8"
+  },
+  "up_blocks.3.attentions.2.transformer_blocks.0.ff.net.2": {
+    "rows": [
+      8192
+    ],
+    "in_features": 1280,
+    "out_features": 320,
+    "precision": "INT8"
+  },
+  "up_blocks.3.resnets.0.time_emb_proj": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 320,
+    "precision": "FP16"
+  },
+  "up_blocks.3.resnets.1.time_emb_proj": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 320,
+    "precision": "FP16"
+  },
+  "up_blocks.3.resnets.2.time_emb_proj": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 320,
+    "precision": "FP16"
+  },
+  "mid_block.attentions.0.transformer_blocks.0.attn1.to_q": {
+    "rows": [
+      128
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "mid_block.attentions.0.transformer_blocks.0.attn1.to_k": {
+    "rows": [
+      128
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "mid_block.attentions.0.transformer_blocks.0.attn1.to_v": {
+    "rows": [
+      128
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "mid_block.attentions.0.transformer_blocks.0.attn1.to_out.0": {
+    "rows": [
+      128
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "mid_block.attentions.0.transformer_blocks.0.attn2.to_q": {
+    "rows": [
+      128
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "mid_block.attentions.0.transformer_blocks.0.attn2.to_k": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "mid_block.attentions.0.transformer_blocks.0.attn2.to_v": {
+    "rows": [
+      154
+    ],
+    "in_features": 768,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "mid_block.attentions.0.transformer_blocks.0.attn2.to_out.0": {
+    "rows": [
+      128
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "mid_block.attentions.0.transformer_blocks.0.ff.net.0.proj": {
+    "rows": [
+      128
+    ],
+    "in_features": 1280,
+    "out_features": 10240,
+    "precision": "INT8"
+  },
+  "mid_block.attentions.0.transformer_blocks.0.ff.net.2": {
+    "rows": [
+      128
+    ],
+    "in_features": 5120,
+    "out_features": 1280,
+    "precision": "INT8"
+  },
+  "mid_block.resnets.0.time_emb_proj": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "FP16"
+  },
+  "mid_block.resnets.1.time_emb_proj": {
+    "rows": [
+      2
+    ],
+    "in_features": 1280,
+    "out_features": 1280,
+    "precision": "FP16"
+  }
+}

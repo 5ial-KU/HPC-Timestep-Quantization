@@ -1,0 +1,19 @@
+{
+  "method": "int8_eager",
+  "gpu": "NVIDIA H200",
+  "model_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "seed": 42,
+  "steps": 50,
+  "resolution": 512,
+  "guidance_scale": 7.5,
+  "weight_types": {
+    "LinearActivationQuantizedTensor": 184
+  },
+  "first_request_s": 10.64420428313315,
+  "mean_latency_s": 10.151726821553893,
+  "median_latency_s": 10.153990024933591,
+  "std_latency_s": 0.013525476282465913,
+  "resident_before_first_request_gib": 2.325662612915039,
+  "mean_peak_gib": 2.953190803527832,
+  "images_per_second": 0.09850540874256239
+}
