@@ -196,3 +196,15 @@ experimental results, ablations and limitations.
   Text-to-Image Alignment, NeurIPS 2023.
 - Stable Diffusion / Latent Diffusion Models, CVPR 2022.
 - PyTorch, TorchAO and Hugging Face Diffusers.
+
+## Reproduce the Main Research Figure
+
+Run the following command from the repository root:
+
+    python scripts/reproduce_joint_figure.py
+
+The script verifies the raw experimental measurements
+and regenerates the main joint-optimization figure
+without requiring GPU inference.
+
+![Joint optimization](results/final_figures/06_joint_tradeoff.png)
