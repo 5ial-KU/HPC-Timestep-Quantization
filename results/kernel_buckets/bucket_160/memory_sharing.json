@@ -1,0 +1,7 @@
+{
+  "shared_parameters": 526,
+  "shared_storage_gib": 1.1498564556241035,
+  "resident_before_gib": 3.9658150672912598,
+  "resident_after_gib": 2.81060791015625,
+  "fp8_layers": 160
+}

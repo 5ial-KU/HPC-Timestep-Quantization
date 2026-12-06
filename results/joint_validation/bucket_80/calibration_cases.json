@@ -1,0 +1,26 @@
+[
+  {
+    "image_id": 116208,
+    "caption_id": 711612,
+    "prompt": "A pizza that is sitting on a platter.",
+    "seed": 1001
+  },
+  {
+    "image_id": 210388,
+    "caption_id": 483071,
+    "prompt": "Hikers make it past a sign post in snowy conditions.",
+    "seed": 1006
+  },
+  {
+    "image_id": 520659,
+    "caption_id": 193498,
+    "prompt": "a white tent cover and many surfboards in a rack and people",
+    "seed": 1011
+  },
+  {
+    "image_id": 1818,
+    "caption_id": 295528,
+    "prompt": "Baby zebra sucking milk from its mothers teat.",
+    "seed": 1016
+  }
+]
