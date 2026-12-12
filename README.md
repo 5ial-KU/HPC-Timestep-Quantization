@@ -1,210 +1,71 @@
-# Joint Timestep and Kernel-Bucket Optimization
-### for Latency-Constrained Diffusion Model Quantization
+# Joint timestep and layer selection for diffusion quantization
 
-**COSC 738 — High Performance Computing | Project 20**  
-**Khalifa University | Fall 2026**
+Khalil Alblooshi | COSC 738 — High Performance Computing | Khalifa University, Fall 2026
 
-## Overview
+**Repository:** [GitHub](https://github.com/5ial-KU/HPC-Timestep-Quantization)
 
-This project investigates hardware-aware mixed-precision
-inference for Stable Diffusion using native GPU quantization,
-timestep sensitivity, kernel-shape selection, precision-switching
-costs and compiled execution graph reuse.
+## About the project
 
-## Research Contribution
+Stable Diffusion generates an image by removing noise over several steps. This project tests whether using lower precision (INT8 or FP8) for some of these steps and layers can make inference more efficient on an NVIDIA H200.
 
-Unlike quality-only timestep scheduling, the proposed method
-jointly selects:
+The final method selects which linear layers and denoising steps use FP8, while keeping the estimated inference time within a given limit. The aim is to allow more FP8 operations, not to claim a speedup over FP16.
 
-- Denoising timesteps to execute at reduced precision.
-- Shape-based groups of linear layers to quantize.
-- Precision schedules satisfying a deployment latency budget.
+## Main results
 
-The optimizer searches 4,096 candidate configurations across
-four kernel-bucket policies and 1,024 timestep assignments.
-
-An empirically calibrated safety margin is incorporated to
-improve deadline compliance.
-
-## Main Findings
-
-- Up to 61.9% higher estimated FP8 MAC coverage under the
-  same latency budget compared with fixed-bucket scheduling.
-- 100% observed deadline compliance across 48 independent
-  joint-scheduler request evaluations.
-- Up to 7.88% lower measured latency against approximately
-  workload-matched fixed-160 controls at the three larger budgets.
-- 2.963 ms measured incremental overhead per precision transition
-  in the controlled switching experiment.
-- 25.15% lower peak allocated memory through shared weights,
-  compared with duplicated dual-model deployment.
-- Zero additional compiled graphs during measured joint
-  validation after warm-up.
-
-## Joint Optimization Results
-
-| Budget (ms) | FP8 layers | FP8 steps | Latency (ms) | FP8 TMACs | PSNR (dB) |
+| Time limit (ms) | FP8 layers | FP8 steps (out of 50) | Mean time (ms) | FP8 TMACs | PSNR (dB) |
 |---:|---:|---:|---:|---:|---:|
 | 600 | 80 | 5 | 562.34 | 0.755 | 42.09 |
 | 650 | 80 | 25 | 605.09 | 3.775 | 38.85 |
 | 700 | 80 | 50 | 654.00 | 7.550 | 27.58 |
 | 750 | 120 | 45 | 692.47 | 10.192 | 28.20 |
 
-All four selected configurations met their deadlines
-in all 12 measured requests per configuration.
+- All 48 joint-method test runs met their deadlines (12 per time limit).
+- Selecting layers and steps together allowed up to 61.9% more estimated FP8 work than selecting steps with a fixed set of 160 layers.
+- The joint method was 5.45–7.88% faster than the approximately workload-matched controls at the three larger time limits. These controls did slightly more estimated FP8 work.
+- FP16 was still the fastest method. Using more FP8 could also lower PSNR (similarity to the FP16 image).
 
-## GenEval and Q-Diffusion Comparison
+![Joint scheduling results](paper/Figures/joint_tradeoff.png)
 
-Earlier timestep-only configurations were evaluated on a
-balanced subset of 30 GenEval prompts with four seeds each.
+The earlier 15- and 30-step methods scored 40.83% on the 120-image GenEval subset, with lower latency than using selective FP8 at every step. The final joint method was not tested on GenEval. Q-Diffusion uses a different model and software setup, so its timing is not a like-for-like comparison.
 
-| Method | Latency (ms) | GenEval |
-|---|---:|---:|
-| Compiled FP16 | 530.46 | 40.00% |
-| Uniform selective FP8 | 725.16 | 40.83% |
-| Proposed timestep-only (15 steps) | 591.95 | 40.83% |
-| Proposed timestep-only (30 steps) | 649.53 | 40.83% |
-| Q-Diffusion W8A8 | 5266.71 | 32.50% |
+## How to run the notebook (no GPU needed)
 
-## Experimental Environment
+Use a separate Python environment and run these commands from the project folder:
 
-| Component | Configuration |
+```bash
+python -m pip install -r notebook_requirements.txt
+jupyter notebook Reproduce_Report.ipynb
+```
+
+Run all cells. The notebook reads the saved measurements and images to recreate the seven tables and seven figures in the report. It does not generate new diffusion images.
+
+To recreate the figures without Jupyter:
+
+```bash
+python scripts/reproduce_report_figures.py
+```
+
+To repeat only the final schedule selection and summarize the saved validation runs:
+
+```bash
+python scripts/joint_scheduler.py
+python scripts/joint_validation.py --summarize
+```
+
+## Project files
+
+| File or folder | What it contains |
 |---|---|
-| GPU | NVIDIA H200 |
-| Python | 3.11.18 |
-| PyTorch | 2.8.0+cu128 |
-| CUDA build | 12.8 |
-| TorchAO | 0.13.0 |
-| Diffusers | 0.35.1 |
-| Transformers | 4.55.4 |
-| Triton | 3.4.0 |
-| Model | Stable Diffusion 1.5 |
-| Sampler | DDIM |
-| Denoising steps | 50 |
-| Resolution | 512 x 512 |
-| Guidance scale | 7.5 |
+| `Final_Project_Report.pdf` | Final report |
+| `Reproduce_Report.ipynb` | Notebook for tables and figures |
+| `scripts/` | Experiment code |
+| `results/` | Saved measurements and images |
+| `profiling/` | Six compressed GPU profiling traces |
+| `reproducibility/` | Python environments, model versions and GPU instructions |
+| `paper/` | LaTeX source and figures |
 
-Model revision:
-451f4fe16113bff5a5d2269ed5ad43b0592e9a14
+The notebook also writes the reproduced tables to `reproduced_tables/`. These tables can be recreated at any time.
 
-## Timestep Sensitivity
+To repeat the GPU experiments, follow the [setup and run instructions](reproducibility/README.md). The original environment versions are recorded, but a fresh installation has not been tested.
 
-![Sensitivity](results/final_figures/01_timestep_sensitivity.png)
-
-## Precision Schedules
-
-![Schedules](results/final_figures/02_precision_schedules.png)
-
-## Latency Comparison
-
-![Latency](results/final_figures/03_latency_comparison.png)
-
-## Semantic Evaluation
-
-![GenEval](results/final_figures/04_geneval_heatmap.png)
-
-## Repository Structure
-
-| Directory | Contents |
-|---|---|
-| scripts/ | Experimental implementations |
-| results/ | Measurements, figures and generated images |
-| profiling/ | Compressed raw profiling traces |
-| reproducibility/ | Experimental environment specifications |
-| paper_assets/ | Research figures and selected images |
-| paper_downloads/ | Downloadable experimental archives |
-
-## Reproducing the Final Optimizer
-
-The following commands use the committed calibration CSVs
-and do not require GPU inference:
-
-    python scripts/joint_scheduler.py
-    python scripts/joint_validation.py --summarize
-
-The first command enumerates the candidate space and
-selects the feasible schedules. The second summarizes
-the existing independent validation measurements.
-
-## Reproducing GPU Experiments
-
-After setting up the experimental environment, model cache
-and required datasets:
-
-    python scripts/shared_scheduler.py
-    python scripts/switching_overhead.py
-    python scripts/latency_budget_scheduler.py
-    python scripts/latency_budget_measured.py
-    python scripts/deadline_validation.py
-    python scripts/guarded_scheduler.py
-    python scripts/deadline_guarded_validation.py
-
-Kernel-bucket calibration:
-
-    for n in 40 80 120 160; do
-        python scripts/kernel_bucket_calibration.py --layers "$n"
-    done
-
-Joint optimization and validation:
-
-    python scripts/joint_scheduler.py
-
-    for n in 80 120 160; do
-        python scripts/joint_validation.py --layers "$n"
-    done
-
-    python scripts/joint_validation.py --summarize
-
-## Raw Profiling Evidence
-
-Six losslessly compressed PyTorch profiling traces are
-available in profiling/.
-
-The manifest records SHA-256 hashes of the original
-uncompressed traces.
-
-Example extraction:
-
-    gzip -dc profiling/fp8_compiled.json.gz > fp8_trace.json
-
-The resulting JSON can be inspected in Perfetto.
-
-## Limitations
-
-- Compiled FP16 remains the fastest tested configuration.
-- The joint optimizer prioritizes quantized MAC coverage
-  rather than enforcing an explicit minimum image quality.
-- Greater quantization coverage can reduce numerical fidelity.
-- The workload-matched controls are approximate.
-- Q-Diffusion uses a different model version and software stack.
-- GenEval evaluates a balanced subset and was conducted on
-  the earlier timestep-only method.
-- The latency and additive error models are approximations.
-- Observed deadline compliance is not a universal guarantee.
-- The kernel-bucket search is restricted to four predefined
-  shape-based policies.
-
-## Research Paper
-
-The accompanying manuscript presents the methodology,
-experimental results, ablations and limitations.
-
-## References
-
-- Q-Diffusion: Quantizing Diffusion Models, ICCV 2023.
-- GenEval: An Object-Focused Framework for Evaluating
-  Text-to-Image Alignment, NeurIPS 2023.
-- Stable Diffusion / Latent Diffusion Models, CVPR 2022.
-- PyTorch, TorchAO and Hugging Face Diffusers.
-
-## Reproduce the Main Research Figure
-
-Run the following command from the repository root:
-
-    python scripts/reproduce_joint_figure.py
-
-The script verifies the raw experimental measurements
-and regenerates the main joint-optimization figure
-without requiring GPU inference.
-
-![Joint optimization](results/final_figures/06_joint_tradeoff.png)
+[GitHub repository](https://github.com/5ial-KU/HPC-Timestep-Quantization) — original experiment snapshot: `0e40a29`.
