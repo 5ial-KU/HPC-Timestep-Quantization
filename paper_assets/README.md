@@ -40,23 +40,6 @@ These are preliminary single-prompt experiments.
 FP16 and native INT8 use ten measured runs;
 simulated INT8 uses three measured runs.
 
-## Research Progress
-
-- [x] HPC environment setup
-- [x] FP16 inference baseline
-- [x] Simulated W8A8 quantization
-- [x] Preliminary image quality analysis
-- [x] Native INT8 correctness verification
-- [x] Native INT8 deployment
-- [ ] Optimized native quantization
-- [ ] Q-Diffusion baseline
-- [ ] Timestep sensitivity analysis
-- [ ] Quality-only precision scheduling
-- [ ] Proposed latency-aware scheduling
-- [ ] COCO and GenEval evaluation
-- [ ] Ablation studies
-- [ ] Final research paper
-
 ## Running the Experiments
 
 Run from the repository root in a compatible
