@@ -33,3 +33,9 @@ tokens.json
 # System files
 .DS_Store
 .ipynb_checkpoints/
+
+/paper_assets/
+/paper_downloads/
+/reproduced_tables/
+.ipynb_checkpoints/
+__pycache__/
